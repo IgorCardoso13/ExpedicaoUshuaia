@@ -1,0 +1,395 @@
+ 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102d49">
+<title>Expedição Ushuaia 2027</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#102d49;
+ font-family:Arial,sans-serif;
+ color:#fff;
+}
+main{
+ max-width:600px;
+ margin:auto;
+ padding:20px;
+ position:relative;
+ z-index:1;
+}
+h1{
+ font-size:23px;
+ text-align:center;
+}
+.sub{
+ color:#c3e8ff;
+ text-align:center;
+ font-size:13px;
+}
+.panel{
+ background:linear-gradient(145deg,#28577b,#163650);
+ border:1px solid #638eae;
+ border-radius:20px;
+ padding:18px;
+ margin:20px 0;
+}
+.goal{
+ font-size:34px;
+ font-weight:bold;
+ text-align:center;
+ margin:18px 0;
+ color:#fff;
+}
+.track{
+ background:#527b99;
+ height:10px;
+ border-radius:20px;
+ overflow:hidden;
+}
+#progress{
+ background:#a5e5ff;
+ height:100%;
+ width:0;
+}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:10px;
+ margin:18px 0;
+}
+.tile{
+ background:#20435f;
+ border:1px solid #638eae;
+ border-radius:12px;
+ padding:14px 10px;
+}
+small{
+ color:#c3e8ff;
+ display:block;
+ margin-bottom:10px;
+}
+strong{
+ color:#fff;
+ font-size:20px;
+}
+.ice{color:#a5e5ff}
+button{
+ font:inherit;
+ color:#fff;
+ background:#28577b;
+ border:1px solid #638eae;
+ border-radius:12px;
+ padding:14px;
+ cursor:pointer;
+}
+.full{width:100%}
+.menu{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:10px;
+}
+.menu button{
+ min-height:90px;
+ font-size:12px;
+}
+.menu span{
+ display:block;
+ font-size:25px;
+ margin-bottom:10px;
+}
+dialog{
+ background:#163650;
+ color:#fff;
+ border:1px solid #638eae;
+ border-radius:18px;
+ width:90%;
+ max-width:420px;
+ padding:20px;
+}
+dialog::backdrop{
+ background:#0009;
+}
+input{
+ width:100%;
+ padding:12px;
+ margin:8px 0 16px;
+ border-radius:8px;
+ border:1px solid #638eae;
+ font-size:16px;
+}
+.line{
+ display:flex;
+ justify-content:space-between;
+ padding:12px 0;
+ border-bottom:1px solid #638eae;
+}
+.snow{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ overflow:hidden;
+ z-index:5;
+}
+.flake{
+ position:absolute;
+ top:-10px;
+ background:white;
+ border-radius:50%;
+ animation:fall linear infinite;
+}
+@keyframes fall{
+ to{transform:translate(15px,110vh)}
+}
+@media(prefers-reduced-motion:reduce){
+ .snow{display:none}
+}
+footer{
+ text-align:center;
+ color:#c3e8ff;
+ font-size:12px;
+ line-height:1.9;
+ padding:25px 0;
+}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main>
+<svg viewBox="0 0 340 145" width="100%">
+<defs>
+<linearGradient id="mount" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#8bbbd8"/>
+<stop offset="1" stop-color="#416b8b"/>
+</linearGradient>
+</defs>
+<path d="M0 145L48 87 77 109 120 44 145 77 180 8 205 57 225 35 273 105 302 78 340 145Z" fill="url(#mount)"/>
+<path d="M77 109L120 44 145 77 180 8 205 57 225 35 273 105 225 67 211 86 180 45 160 91 145 85 120 72Z" fill="#f0faff"/>
+<path d="M180 8L180 45 205 57Z M120 44L120 72 145 77Z" fill="#a8d1e8"/>
+<path d="M0 139Q80 123 170 139T340 135V145H0Z" fill="#dceef9"/>
+</svg>
+<h1>EXPEDIÇÃO USHUAIA 2027</h1>
+<p class="sub">DE LIMEIRA AO FIM DO MUNDO</p>
+<section class="panel">
+<p class="sub">🏔️ FALTA GUARDAR</p>
+<div class="goal" id="remaining"></div>
+<div class="track"><div id="progress"></div></div>
+<p class="sub" id="percent"></p>
+<div class="grid">
+<button class="tile" onclick="historyOpen()">
+<small>Total acumulado</small>
+<strong class="ice" id="total"></strong>
+<small style="margin:8px 0 0">Ver histórico</small>
+</button>
+<div class="tile">
+<small>Meta financeira</small>
+<strong>R$ 30.000,00</strong>
+</div>
+<div class="tile">
+<small>Dias restantes</small>
+<strong id="days"></strong>
+</div>
+<div class="tile">
+<small>Meta diária</small>
+<strong id="daily"></strong>
+</div>
+<div class="tile">
+<small>Meta mensal · 30 dias</small>
+<strong id="monthly"></strong>
+</div>
+<div class="tile">
+<small>Último aporte</small>
+<strong class="ice" id="last"></strong>
+</div>
+</div>
+<button class="full" onclick="document.getElementById('deposit').showModal()">
+＋ Registrar novo aporte
+</button>
+</section>
+<div class="menu" id="menu"></div>
+<footer>
+⬇️ Ruta 40 • ⬆️ Ruta 3<br>
+01/11/2027 — 30/11/2027<br>
+30 DIAS DE EXPEDIÇÃO<br>
+<span style="font-size:27px">🇧🇷 🇺🇾 🇦🇷 🇨🇱</span><br>
+BRASIL • URUGUAI • ARGENTINA • CHILE<br>
+🏍️ HONDA CG 160 TITAN • 2020<br><br>
+<i>Que a vida me encontre sempre a caminho de algum sonho.</i>
+<br><br>Versão 1.0
+</footer>
+</main>
+<dialog id="deposit">
+<form id="depositForm">
+<h2>Novo aporte</h2>
+<label>Data</label>
+<input type="date" id="date" required>
+<label>Valor em reais</label>
+<input type="number" id="amount" min="0.01" step="0.01" required>
+<button type="submit" class="full">Salvar aporte</button>
+</form>
+<br>
+<button class="full" onclick="document.getElementById('deposit').close()">Cancelar</button>
+</dialog>
+<dialog id="history">
+<h2>Histórico de aportes</h2>
+<div id="historyList"></div>
+<br>
+<button class="full" onclick="document.getElementById('history').close()">Fechar</button>
+</dialog>
+<dialog id="settings">
+<h2>Configurações</h2>
+<button class="full" onclick="backup()">Exportar backup</button>
+<p>Restaurar backup financeiro:</p>
+<input type="file" id="restore" accept=".json">
+<button class="full" onclick="document.getElementById('settings').close()">Fechar</button>
+</dialog>
+<dialog id="section">
+<h2 id="sectionTitle"></h2>
+<p>Funcionalidade prevista para uma próxima versão.</p>
+<button class="full" onclick="document.getElementById('section').close()">Fechar</button>
+</dialog>
+<script>
+const $=id=>document.getElementById(id);
+const key='ushuaia.aportes.v1';
+const goal=3000000;
+let deposits=[];
+try{
+ deposits=JSON.parse(localStorage.getItem(key)||'[]');
+}catch(e){
+ alert('Não foi possível ler os dados salvos.');
+}
+const money=n=>(n/100).toLocaleString('pt-BR',{
+ style:'currency',currency:'BRL'
+});
+function today(){
+ const d=new Date();
+ return d.getFullYear()+'-'+
+ String(d.getMonth()+1).padStart(2,'0')+'-'+
+ String(d.getDate()).padStart(2,'0');
+}
+$('date').value=today();
+function render(){
+ const total=deposits.reduce((s,d)=>s+d.cents,0);
+ const left=Math.max(0,goal-total);
+ const days=Math.max(0,Math.round(
+ (Date.parse('2027-11-01')-Date.parse(today()))/86400000
+ ));
+ $('total').textContent=money(total);
+ $('remaining').textContent=money(left);
+ $('days').textContent=days+' dias';
+ $('daily').textContent=days?money(left/days):'—';
+ $('monthly').textContent=days?money(left/days*30):'—';
+ $('last').textContent=deposits.length?
+ money(deposits[deposits.length-1].cents):money(0);
+ $('percent').textContent='❄️ '+(total/goal*100).toFixed(2).replace('.',',')+'% da jornada conquistada';
+ $('progress').style.width=Math.min(100,total/goal*100)+'%';
+}
+function save(next){
+ try{
+ localStorage.setItem(key,JSON.stringify(next));
+ deposits=next;
+ render();
+ return true;
+ }catch(e){
+ alert('Não foi possível salvar. Verifique o armazenamento.');
+ return false;
+ }
+}
+$('depositForm').onsubmit=e=>{
+ e.preventDefault();
+ const cents=Math.round(Number($('amount').value)*100);
+ if(!Number.isSafeInteger(cents)||cents<=0)return;
+ if(save([...deposits,{date:$('date').value,cents}])){
+ $('amount').value='';
+ $('deposit').close();
+ }
+};
+function historyOpen(){
+ const grouped={};
+ deposits.forEach(d=>{
+ grouped[d.date]=(grouped[d.date]||0)+d.cents;
+ });
+ $('historyList').replaceChildren();
+ Object.keys(grouped).sort().reverse().forEach(date=>{
+ const row=document.createElement('div');
+ row.className='line';
+ const a=document.createElement('span');
+ const b=document.createElement('span');
+ a.textContent=date.split('-').reverse().join('/');
+ b.textContent=money(grouped[date]);
+ b.className='ice';
+ row.append(a,b);
+ $('historyList').append(row);
+ });
+ if(!deposits.length)$('historyList').textContent='Nenhum aporte registrado.';
+ $('history').showModal();
+}
+function backup(){
+ const blob=new Blob([JSON.stringify({
+ version:1,deposits
+ },null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;
+ a.download='ushuaia-backup-'+today()+'.json';
+ a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+$('restore').onchange=async e=>{
+ try{
+ const file=e.target.files[0];
+ if(!file)return;
+ const data=JSON.parse(await file.text());
+ if(data.version!==1||!Array.isArray(data.deposits)||
+ !data.deposits.every(d=>
+ typeof d.date==='string'&&
+ /^\d{4}-\d{2}-\d{2}$/.test(d.date)&&
+ Number.isSafeInteger(d.cents)&&d.cents>0
+ ))throw Error();
+ if(confirm('Substituir os aportes atuais pelo backup?')){
+ save(data.deposits);
+ }
+ }catch(e){
+ alert('Arquivo de backup inválido.');
+ }
+ e.target.value='';
+};
+const sections=[
+ ['💰','Financeiro'],['🗺️','Roteiro'],
+ ['☑️','Checklist'],['🏍️','Motocicleta'],
+ ['🔧','Manutenção'],['🧥','Vestuário'],
+ ['🧰','Ferramentas'],['🧳','Bagagem'],
+ ['📄','Documentos'],['📷','Fotografias'],
+ ['🎵','Playlist'],['🌨️','Clima'],
+ ['📖','Diário'],['🩹','Saúde'],
+ ['⚙️','Configurações']
+];
+sections.forEach(([icon,name])=>{
+ const b=document.createElement('button');
+ const s=document.createElement('span');
+ s.textContent=icon;
+ b.append(s,document.createTextNode(name));
+ b.onclick=()=>{
+ if(name==='Financeiro')historyOpen();
+ else if(name==='Configurações')$('settings').showModal();
+ else{
+ $('sectionTitle').textContent=name;
+ $('section').showModal();
+ }
+ };
+ $('menu').append(b);
+});
+for(let i=0;i<65;i++){
+ const f=document.createElement('span');
+ const size=1+Math.random()*3;
+ f.className='flake';
+ f.style.cssText=`left:${Math.random()*100}%;width:${size}px;height:${size}px;opacity:${.2+Math.random()*.45};animation-duration:${10+Math.random()*18}s;animation-delay:-${Math.random()*28}s`;
+ $('snow').append(f);
+}
+render();
+</script>
+</body>
+</html>

@@ -183,7 +183,7 @@ footer{
  display:flex;
  align-items:center;
  justify-content:center;
- transition:opacity .5s ease;
+ transition:opacity .2s ease;
 ">
 <img src="./splash.png"
  alt="Expedição Ushuaia 2027"
@@ -191,14 +191,14 @@ footer{
 </div>
 
 <script>
-window.addEventListener('load',function(){
+document.addEventListener('DOMContentLoaded',function(){
  const splash=document.getElementById('splashScreen');
  setTimeout(function(){
   splash.style.opacity='0';
   setTimeout(function(){
    splash.remove();
-  },500);
- },2000);
+  },200);
+ },700);
 });
 </script>
 

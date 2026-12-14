@@ -1,4 +1,4 @@
-const CACHE = 'ushuaia-2027-v1';
+const CACHE = 'ushuaia-2027-v2';
 const PREFIX = 'ushuaia-2027-';
 
 const FILES = [
@@ -6,7 +6,8 @@ const FILES = [
   './index.html',
   './manifest.json',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './splash.png'
 ];
 
 self.addEventListener('install', event => {
@@ -40,11 +41,9 @@ self.addEventListener('fetch', event => {
     fetch(event.request).then(response => {
       if (response.ok) {
         const copy = response.clone();
-        event.waitUntil(
-          caches.open(CACHE).then(cache =>
-            cache.put(event.request, copy)
-          )
-        );
+        caches.open(CACHE).then(cache =>
+          cache.put(event.request, copy)
+        ).catch(() => {});
       }
       return response;
     }).catch(async () => {

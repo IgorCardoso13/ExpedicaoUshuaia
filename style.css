@@ -58,3 +58,6 @@
 .premium38 .cockpitfoot37 .alt383{z-index:1;}
 .premium38 .cycle382 small{padding-right:10px;}
 .premium38.day37 .cockpithead37{background:#d7edf6a8;}
+
+/* 3.9.0 — progressive frost and cockpit alerts */
+.cockpit37 .metric31.alert390 strong{color:#ff6268!important}.cockpit37.day37 .metric31.alert390 strong{color:#b51c26!important}.cockpit37 .fuelbars38 span:nth-child(-n+5){background:#63343e}.cockpit37 .fuelbars38 span.lit38:nth-child(-n+5){background:#ff505b;box-shadow:0 0 5px #ff505b55}.cockpit37.day37 .fuelbars38 span:nth-child(-n+5){background:#e7b7bb}.cockpit37.day37 .fuelbars38 span.lit38:nth-child(-n+5){background:#c62836}.cockpit37 .frost390{position:relative;isolation:isolate;overflow:hidden}.cockpit37 .frost390:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:var(--ice390,0);transition:opacity 1.5s ease;box-shadow:inset 0 0 12px 3px #d8f7ff; background:radial-gradient(ellipse at center,transparent 40%,#c6edff88 100%),repeating-conic-gradient(from 15deg at 0% 0%,transparent 0deg 12deg,#e4faff88 13deg 14deg,transparent 15deg 30deg),repeating-conic-gradient(from 15deg at 100% 100%,transparent 0deg 18deg,#e4faff88 19deg 20deg,transparent 21deg 40deg);z-index:-1}.cockpit37 .frost390 strong{position:relative;z-index:1}

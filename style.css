@@ -44,3 +44,17 @@
 .premium38.day37 .dialread38 strong,.premium38.day37 .dialread38 small{color:#102d49;text-shadow:none;}
 .premium38.day37.fast38 .dialread38 strong,.premium38.day37 .dialread38 small:last-child{color:#a51d30;}
 .premium38.day37 .cycle382:after{color:#166584;}
+
+/* 3.8.4 — refinamento, mesma paleta e paisagem original */
+.panelhost371 .premium38,.panelhost371 .premium38:fullscreen{background:linear-gradient(180deg,#061d30d9 0%,#061d3090 55%,#061d30b8 100%),url('./cockpit-montanha.webp') center 65%/cover no-repeat;}
+.panelhost371 .premium38.day37,.panelhost371 .premium38.day37:fullscreen{background:linear-gradient(180deg,#b8e4f5e8 0%,#a4d7e9b0 45%,#76b9d9a8 100%),url('./cockpit-montanha.webp') center 65%/cover no-repeat;color:#102d49;}
+.premium38::before,.premium38::after{opacity:.22;}
+.premium38 .metric31{border-radius:2cqh;box-shadow:inset 0 1px 0 #a5e5ff30,inset 0 0 10px #25bff61a,0 2px 7px #02172545;}
+.premium38.day37 .metric31{background:linear-gradient(145deg,#e0f4f9e8,#b3dcece0);box-shadow:inset 0 1px 0 #e5faffaa,0 2px 6px #397c9a28;}
+.premium38.day37 .metric31 small,.premium38.day37 .metric31 strong{color:#102d49;}
+.premium38 .dial38{width:min(100%,66cqh);max-height:100%;}
+.premium38 .dial38 svg{max-height:66cqh;filter:drop-shadow(0 2px 4px #061d3060);}
+.premium38 .mount383{opacity:.94;}
+.premium38 .cockpitfoot37 .alt383{z-index:1;}
+.premium38 .cycle382 small{padding-right:10px;}
+.premium38.day37 .cockpithead37{background:#d7edf6a8;}

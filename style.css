@@ -65,3 +65,33 @@
 /* 3.9.2 */
 .arc392{stroke-dasharray:40 100;animation:arc392 4s ease-in-out infinite;stroke-linecap:round}@keyframes arc392{0%,100%{stroke-dasharray:40 100}50%{stroke-dasharray:50 100}}
 #splash img{animation:opening392 7s ease-in-out both}#splash:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,#bceaff38 49%,transparent 65%);animation:shine392 7s ease-in-out both}#skip{z-index:2}@keyframes opening392{0%{opacity:.35;transform:scale(.96);filter:brightness(.7)}25%{opacity:1;filter:brightness(1)}85%{transform:scale(1.035)}100%{transform:scale(1.06);opacity:1}}@keyframes shine392{0%,15%{transform:translateX(-100%)}70%,100%{transform:translateX(100%)}}#splash{overflow:hidden}progress{width:100%;accent-color:#a5e5ff}.line[draggable=true]{cursor:grab}@media(prefers-color-scheme:light){.cockpitEntry391 #entry391 stop:first-child{stop-color:#356783}.cockpitEntry391 #entry391 stop:last-child{stop-color:#80b9d4}}@media(prefers-reduced-motion:reduce){.arc392,#splash img,#splash:after{animation:none}}
+
+/* 3.9.3 — module-specific entrance, existing colors and layout retained */
+#modal .enter393{animation:module393docs .46s cubic-bezier(.2,.7,.2,1) both}
+#modal[data-transition393=finance] .enter393{animation-name:module393finance;animation-duration:.55s}
+#modal[data-transition393=fuel] .enter393{animation-name:module393fuel;animation-duration:.55s}
+#modal[data-transition393=route] .enter393{animation-name:module393route;animation-duration:.6s}
+#modal[data-transition393=weather] .enter393{animation-name:module393weather;animation-duration:.65s}
+#modal[data-transition393=check] .enter393{animation-name:module393check}
+#modal[data-transition393=check] .enter393>*:nth-child(-n+5){animation:module393docs .4s both;animation-delay:calc(var(--step393,0)*45ms)}
+#modal[data-transition393=check] .enter393>*:nth-child(2){--step393:1}#modal[data-transition393=check] .enter393>*:nth-child(3){--step393:2}#modal[data-transition393=check] .enter393>*:nth-child(4){--step393:3}#modal[data-transition393=check] .enter393>*:nth-child(5){--step393:4}
+#modal[data-transition393=scan] .enter393{animation-name:module393scan;animation-duration:.55s}
+#modal[data-transition393=music] .enter393{animation-name:module393music;animation-duration:.55s}
+#modal[data-transition393=bag] .enter393{animation-name:module393bag}
+#modal[data-transition393=photo] .enter393{animation-name:module393photo;animation-duration:.6s}
+@keyframes module393docs{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@keyframes module393finance{from{opacity:0;transform:translateY(12px);filter:brightness(1.2)}to{opacity:1;transform:none;filter:none}}
+@keyframes module393fuel{from{opacity:.3;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0)}}
+@keyframes module393route{from{opacity:0;transform:translate(-10px,15px)}to{opacity:1;transform:none}}
+@keyframes module393weather{from{opacity:0;filter:blur(7px)}to{opacity:1;filter:none}}
+@keyframes module393check{from{opacity:.4}to{opacity:1}}
+@keyframes module393scan{from{opacity:.4;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0)}}
+@keyframes module393music{0%{opacity:0;transform:scale(.97)}60%{opacity:1;transform:scale(1.008)}100%{transform:none}}
+@keyframes module393bag{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes module393photo{from{opacity:0;clip-path:circle(10% at 50% 45%)}to{opacity:1;clip-path:circle(150% at 50% 45%)}}
+/* Arc starts at 150°, spans 240°. 45% = 258°; 65% = 306°. Needle points up at 270°. */
+.cockpitEntry391 .arc392{animation:arc393 4s ease-in-out infinite;stroke-dasharray:45 100}
+.cockpitEntry391 .needle391{animation:needle393 4s ease-in-out infinite;transform:rotate(-12deg)}
+@keyframes arc393{0%,100%{stroke-dasharray:45 100}50%{stroke-dasharray:65 100}}
+@keyframes needle393{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(36deg)}}
+@media(prefers-reduced-motion:reduce){#modal .enter393,#modal .enter393>*{animation:none!important}.cockpitEntry391 .arc392,.cockpitEntry391 .needle391{animation:none}}

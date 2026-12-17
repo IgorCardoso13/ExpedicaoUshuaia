@@ -166,3 +166,5 @@
 .premium38.day37 .dialread38 strong{text-shadow:0 1px 0 #e5faffaa}
 .premium38.day37 .metric31{box-shadow:inset 0 1px 0 #ffffffb0,0 2px 5px #397c9a30}
 .premium38.day37 .dial38 svg .arc38{filter:none}
+
+.utility397{border:1px solid #77b8dc66;padding:14px;margin:10px 0;border-radius:12px;overflow-wrap:anywhere}.utility397 small{letter-spacing:.12em;font-weight:700}.utility397 p{margin:8px 0}.utilityButtons397{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}.utilityButtons397 button{min-width:0;padding:10px 4px}.fx31.utility397 h2{font-size:clamp(24px,7vw,42px);font-variant-numeric:tabular-nums}.utility397 button{margin:6px 4px 0 0}

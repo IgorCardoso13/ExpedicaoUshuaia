@@ -216,3 +216,118 @@
 /* Preserve the original square-ish tile radius; keep controls readable on small displays. */
 @media(max-width:360px){#menu{gap:7px}#menu button{min-height:86px;font-size:11px}.moduleMark3999{width:30px;height:30px;flex-basis:30px}#modal .top{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){#menu button,#modal .top,#modal .top:after,#modal .enter393,#modal .enter393>*,.cockpitEntry391 .arc392,.cockpitEntry391 .needle391{animation:none!important;transition:none!important}}
+
+/* 4.0.0 • Beyond the Horizon. Same glacial identity and original instrument palettes. */
+#splash[hidden]{display:none!important}
+#splash{display:block;background:#071c30;isolation:isolate;overflow:hidden;position:fixed;inset:0;z-index:1000;color:#f4fbff}
+#splash:after{display:none}
+.introSky400{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#5b8da6 0%,#16394e 30%,#081c2e 69%,#04121f 100%);animation:none}
+.introGlow400{position:absolute;inset:12% 6% 25%;background:radial-gradient(ellipse,#b6e5ff40,transparent 62%);filter:blur(14px)}
+.introPeak400{position:absolute;bottom:27%;height:52%;width:43%;background:linear-gradient(112deg,#4e7b94 0 38%,#2e536e 39% 64%,#163248 65%);clip-path:polygon(50% 0,62% 22%,70% 45%,80% 57%,100% 100%,0 100%,21% 58%,36% 38%);transform-origin:50% 100%}
+.introPeak400:before{content:'';position:absolute;inset:0;background:linear-gradient(105deg,#f0fbff 0 48%,#a8c9da 49% 60%,#759cb3 61%);clip-path:polygon(50% 0,74% 52%,55% 36%,47% 49%,38% 34%,22% 59%)}
+.introPeak400:after{content:'';position:absolute;inset:5% 0 0;background:repeating-linear-gradient(108deg,transparent 0 12px,#0c2e4930 13px 14px,transparent 16px 25px);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.peakA400{left:23%;height:60%;width:54%;bottom:24%;z-index:1}
+.peakB400{left:-4%;height:45%;bottom:24%;width:49%;z-index:2;filter:brightness(.81)}
+.peakC400{right:-3%;height:49%;bottom:25%;width:48%;z-index:2;filter:brightness(.84)}
+.peakD400{left:49%;height:48%;bottom:25%;width:30%;z-index:1;filter:brightness(.93)}
+.introRidge400{position:absolute;z-index:3;inset:58% 0 0;background:linear-gradient(155deg,#13354c,#071b2c);clip-path:polygon(0 19%,20% 0,45% 15%,73% 1%,100% 20%,100% 100%,0 100%)}
+.introRoad400{position:absolute;z-index:4;inset:68% 0 0;background:linear-gradient(180deg,#698fa1,#25485e 85%);clip-path:polygon(0 17%,50% 0,100% 17%,100% 100%,0 100%)}
+.introRoad400:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#193849,#041321);clip-path:polygon(49% 0,51% 0,99% 100%,1% 100%)}
+.introRoad400 i{position:absolute;inset:0 49.7%;background:repeating-linear-gradient(180deg,transparent 0 13%,#c5e6f5 14% 18%,transparent 19% 25%);opacity:.65}
+.introTrace400{position:absolute;z-index:5;bottom:9%;left:50%;height:32%;width:2px;background:linear-gradient(0deg,#77d9ff33,#d2f7ff,#e1fbff);box-shadow:0 0 12px #bdefff;transform-origin:bottom;opacity:.88}
+.introTrace400::after{content:'';position:absolute;top:-3px;left:-3px;width:8px;height:8px;border-radius:50%;background:#e5faff;box-shadow:0 0 14px 4px #c0eaff}
+.introWords400{position:absolute;z-index:7;left:5%;right:5%;top:40%;text-align:center;display:flex;flex-direction:column;align-items:center;text-shadow:0 3px 15px #041827bb}
+.introWords400 span{font-size:clamp(12px,3.6vw,19px);letter-spacing:.55em;margin-left:.5em}
+.introWords400 strong{font-size:clamp(35px,13vw,95px);letter-spacing:.015em;line-height:1.1;font-weight:900;margin:9px 0;background:linear-gradient(180deg,#effbff 4%,#c3dfed 38%,#7797aa 54%,#c1e0eb 85%);background-clip:text;color:transparent;filter:drop-shadow(0 4px 7px #020e1caa);text-shadow:none;white-space:nowrap}
+.introWords400 b{font-size:clamp(22px,7vw,42px);font-weight:400;letter-spacing:.14em}
+.introRule400{height:1px;width:77%;margin:21px 0 13px;background:linear-gradient(90deg,transparent,#d2efff,transparent)}
+.introWords400 p{font-size:clamp(10px,2.5vw,15px);letter-spacing:.23em;margin:0 0 12px}
+.introWords400 small{font-size:12px;color:#e4f3fc;letter-spacing:.13em}
+.introWords400 em{font-size:12px;font-weight:700;letter-spacing:.22em;margin-top:12px;color:#c9eaff;font-style:italic}
+.introControls400{position:absolute;z-index:12;left:5%;right:5%;bottom:max(14px,env(safe-area-inset-bottom));display:flex;gap:12px;justify-content:space-between;align-items:center}
+#skip,#sound400{position:static;min-height:43px;padding:10px 13px;background:#061a2bd0;border:1px solid #85b9d38c;border-radius:30px;color:#e0f3ff;font-size:12px}
+#introSnow400{position:absolute;z-index:6;inset:0;pointer-events:none;overflow:hidden}
+.running400 .introSky400{animation:introSky400 12s cubic-bezier(.2,.6,.2,1) both}
+.running400 .introPeak400{animation:peakRise400 4s cubic-bezier(.13,.65,.3,1) both}
+.running400 .peakB400{animation-delay:.18s}.running400 .peakC400{animation-delay:.36s}
+.running400 .introTrace400{animation:traceRise400 7s 1.9s cubic-bezier(.3,.55,.2,1) both}
+.running400 .introWords400 span{animation:wordReveal400 2.1s 1.2s both}
+.running400 .introWords400 strong{animation:wordReveal400 2.6s 2.25s both}
+.running400 .introWords400 b{animation:wordReveal400 2s 3.35s both}
+.running400 .introRule400,.running400 .introWords400 p{animation:wordReveal400 2s 5s both}
+.running400 .introWords400 small,.running400 .introWords400 em{animation:wordReveal400 1.9s 6.65s both}
+@keyframes introSky400{0%{opacity:.35;transform:scale(1.085)}20%{opacity:1}100%{transform:scale(1)}}
+@keyframes peakRise400{from{opacity:.1;transform:translateY(7%) scale(.97)}to{opacity:1;transform:none}}
+@keyframes traceRise400{from{transform:scaleY(0);opacity:0}to{transform:scaleY(1);opacity:.92}}
+@keyframes wordReveal400{from{opacity:0;transform:translateY(12px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+@media(orientation:landscape){.introWords400{top:22%}.introWords400 strong{font-size:clamp(40px,8vw,85px)}.introWords400 span{font-size:14px}.introWords400 b{font-size:25px}.introRule400{margin:10px 0}.introWords400 p{font-size:10px;margin-bottom:6px}.introWords400 em{margin-top:5px}.introPeak400{width:28%;left:36%}.peakB400{left:22%}.peakC400{left:53%}.peakD400{left:49%}}
+/* Layered snowfall is non-interactive, including on the international account. */
+#snow,.financeSnow400,#introSnow400,.weatherFX400{pointer-events:none;overflow:hidden}
+.panel{position:relative;isolation:isolate;overflow:hidden;box-shadow:inset 0 1px 0 #d9f6ff28,0 12px 35px #06182c44}
+.financeSnow400{position:absolute;inset:0;z-index:-1;opacity:.74}
+.panel>*:not(.financeSnow400){position:relative}
+.particle400{display:block;position:absolute;top:-14px;left:var(--x);width:var(--size);height:var(--size);border-radius:50%;background:#eefaff;opacity:var(--alpha);filter:blur(var(--blur));animation:fall400 var(--fall) var(--delay) linear infinite;will-change:transform}
+@keyframes fall400{from{transform:translate3d(0,-12px,0)}to{transform:translate3d(var(--drift),110dvh,0)}}
+.financeSnow400 .particle400{animation-name:financeFall400}
+@keyframes financeFall400{from{transform:translate3d(0,-12px,0)}to{transform:translate3d(var(--drift),440px,0)}}
+body:has(dialog[open]) #snow .particle400,body:has(dialog[open]) .financeSnow400 .particle400{animation-play-state:paused}
+#splash[hidden] .particle400{animation-play-state:paused}
+.panel [hidden]{display:none!important}
+/* A single interpolated speed controls all three instruments. */
+.premium38 .segment400{fill:currentColor;opacity:.17;transition:opacity .12s}
+.premium38 .segment400.lit400{opacity:1}
+.premium38 .arc38,.premium38 .needle3999{transition:none!important}
+.premium38 .dialread38 strong{font-size:clamp(32px,10cqh,75px);font-variant-numeric:tabular-nums}
+.premium38 .needle3999 path{stroke-width:3}
+.premium38 .cockpithead37{gap:clamp(4px,1.5cqh,12px)}
+.gps400{display:inline-flex;align-items:center;gap:5px;color:var(--signal,#879ba8);font-size:clamp(9px,2.8cqh,15px);white-space:nowrap;flex-shrink:0}
+.gpsBars400{display:flex;align-items:flex-end;gap:2px;height:17px}
+.gpsBars400 i{height:30%;width:4px;border-radius:1px;background:#8395a55c}
+.gpsBars400 i:nth-child(2){height:50%}.gpsBars400 i:nth-child(3){height:75%}.gpsBars400 i:nth-child(4){height:100%}
+.gpsBars400 .on400{background:var(--signal);box-shadow:0 0 4px var(--signal)}
+.net400{font-weight:750;color:#75d9c2!important;font-size:clamp(8px,2cqh,12px)!important;white-space:nowrap}
+.net400.offline400{color:#ff9e91!important}
+.day37 .gps400{filter:saturate(1.2) brightness(.68)}
+.day37 .net400{color:#276e5d!important}
+.day37 .net400.offline400{color:#9e3835!important}
+.starting382 .metric31{opacity:clamp(0,calc((var(--cards382,0) - var(--tile400,0)) * 2.4),1);transform:translateY(calc(12px * (1 - var(--cards382,0))))}
+.starting382 .metric31:nth-child(2){--tile400:.12}.starting382 .metric31:nth-child(3){--tile400:.24}.starting382 .metric31:nth-child(4){--tile400:.34}.starting382 .metric31:nth-child(5){--tile400:.43}
+/* Weather illustrations: no stock photos; atmospheric scene responds to the selected coordinates. */
+.weatherScene400{position:relative;isolation:isolate;overflow:hidden;height:185px;min-height:140px;margin:-7px -7px 15px;border-radius:11px;border:1px solid #9edaf04a;background:linear-gradient(180deg,#134462,#6daac3 69%,#b4d8e3)}
+.weatherScene400.night400{background:linear-gradient(180deg,#04162e,#1b3b5b 75%,#698396)}
+.weatherScene400.cloudy400,.weatherScene400.storm400{background:linear-gradient(180deg,#233f56,#7795a5)}
+.sceneShapes400,.weatherFX400{position:absolute;inset:0;overflow:hidden}
+.sceneShapes400 i{position:absolute;display:block}
+.skyOrb400{width:37px;height:37px;background:#fff4c0;box-shadow:0 0 24px #ffffc280;border-radius:50%;top:18%;right:15%}
+.night400 .skyOrb400{background:#d9f3ff;box-shadow:0 0 25px #a6e2ff77}
+.cloud400{width:55%;height:19%;border-radius:50%;top:20%;left:-12%;background:#d7e9f0a0;filter:blur(8px);animation:cloud400 20s ease-in-out infinite alternate}
+.cloud400.second400{top:31%;left:56%;width:42%;opacity:.55;animation-delay:-8s}
+@keyframes cloud400{to{transform:translateX(35px)}}
+.ridge400{inset:22% -8% 0;background:linear-gradient(120deg,#426982,#24485e);clip-path:polygon(0 68%,20% 42%,32% 64%,49% 12%,66% 53%,78% 20%,100% 70%,100% 100%,0 100%)}
+.ridge400.second400{inset:36% -2% 0;background:linear-gradient(120deg,#315369,#12344a);clip-path:polygon(0 62%,17% 40%,37% 74%,57% 25%,72% 58%,88% 34%,100% 68%,100% 100%,0 100%)}
+.landmark400{left:12%;right:12%;bottom:18%;height:65%;background:linear-gradient(120deg,#e7f6ff,#6f9bae 56%,#315e78 57%);clip-path:polygon(0 100%,24% 46%,30% 68%,51% 0,69% 62%,79% 32%,100% 100%)}
+.horizon400{inset:78% 0 0;background:linear-gradient(180deg,#608eac,#17384d)}
+.steppe .landmark400,.generic .landmark400{height:35%;background:#52796e;clip-path:polygon(0 85%,18% 30%,38% 57%,59% 15%,79% 39%,100% 10%,100% 100%,0 100%);left:0;right:0;bottom:15%}
+.lake .horizon400,.coast .horizon400,.ushuaia .horizon400{background:repeating-linear-gradient(177deg,#5a91ad 0 5px,#366c88 7px 10px,#2a5877 12px 17px)}
+.obelisk .landmark400{left:46%;right:46%;height:77%;bottom:12%;background:linear-gradient(90deg,#e5e9e5 50%,#829fae 51%);clip-path:polygon(50% 0,76% 15%,90% 100%,10% 100%,24% 15%)}
+.limeira .landmark400{left:30%;right:30%;height:65%;background:linear-gradient(90deg,#9cb6bf,#d7e5dc 50%,#628399);clip-path:polygon(0 100%,0 40%,15% 15%,29% 40%,29% 67%,35% 67%,50% 35%,65% 67%,71% 67%,71% 40%,85% 15%,100% 40%,100% 100%)}
+.garden .landmark400{left:27%;right:27%;bottom:15%;height:66%;background:repeating-linear-gradient(90deg,#c3f1ed 0 5px,#397b85 5px 8px);clip-path:polygon(0 100%,0 68%,12% 68%,12% 42%,24% 30%,32% 45%,50% 0,68% 45%,76% 30%,88% 42%,88% 68%,100% 68%,100% 100%)}
+.coast .landmark400{left:65%;right:21%;height:53%;background:linear-gradient(90deg,#dceef5,#7b9cab);clip-path:polygon(45% 0,58% 0,58% 10%,83% 15%,83% 30%,66% 30%,87% 100%,13% 100%,34% 30%,17% 30%,17% 15%,45% 10%)}
+.sceneLabel400{position:absolute;left:8px;right:8px;bottom:7px;font-size:10px;background:#031b2dcc;padding:5px 8px;line-height:1.25;border-radius:7px;color:#f3faff!important}
+.weatherFX400 .particle400{animation-name:weatherFall400}
+.weatherFX400 .rain{width:1.4px;height:20px;border-radius:0;background:linear-gradient(transparent,#d5f6ff);filter:none;animation-name:rainFall400;opacity:.55}
+@keyframes weatherFall400{to{transform:translate3d(var(--drift),205px,0)}}
+@keyframes rainFall400{from{transform:translate3d(20px,-30px,0) rotate(15deg)}to{transform:translate3d(-30px,205px,0) rotate(15deg)}}
+.storm400:after{content:'';position:absolute;inset:0;background:#bfe9ff;opacity:0;pointer-events:none;animation:lightning400 14s infinite}
+@keyframes lightning400{0%,86%,90%,100%{opacity:0}88%{opacity:.17}89%{opacity:.06}}
+.wind400 .cloud400{animation-duration:7s}
+.capture400 select,.capture400 .wide{width:100%;margin-top:8px}
+@media(prefers-reduced-motion:reduce){.particle400,.cloud400,.storm400:after{animation:none!important}.running400 .introSky400,.running400 .introPeak400,.running400 .introTrace400,.running400 .introWords400>*{animation:none!important}.starting382 .metric31{opacity:1;transform:none}}
+body.introActive400{overflow:hidden}
+.premium38 .cockpithead37 .net400::before{content:none}
+.premium38.day37 .mount383{filter:brightness(1.45) saturate(.8)}
+.premium38.day37 .segment400{color:#197c9a}
+.weatherScene400.night400 .landmark400{filter:brightness(.78)}
+.financeSnow400{z-index:0}
+.panel>*:not(.financeSnow400){z-index:1}
+.financeSnow400 .particle400{opacity:calc(var(--alpha)*.7)}

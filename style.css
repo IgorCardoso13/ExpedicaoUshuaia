@@ -173,3 +173,46 @@
 
 /* 3.9.9: legibilidade e acessibilidade, sem mudar a identidade. */
 .global398 h2,.global398 .tile strong,.summary399 p{font-variant-numeric:tabular-nums}.global398 .tile{min-width:0;overflow-wrap:anywhere}.global398 .tile strong{font-size:clamp(14px,4vw,21px)}.switch398 button:focus-visible,.global398 button:focus-visible{outline:2px solid #bceaff;outline-offset:3px}.utility397 progress{display:block;width:100%;margin:5px 0 12px;accent-color:#81cfff}.panel[data-account399=global] .global398{animation:account399 .25s ease-out}@keyframes account399{from{opacity:.65;transform:translateX(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.panel[data-account399=global] .global398{animation:none}}
+
+/* 3.9.9.9 — acabamento glacial final. Nenhuma alteração nas duas aberturas. */
+:root{--finish-edge:#75b6d17a;--finish-text:#e4f5ff;--finish-accent:#a5e5ff}
+#menu{gap:10px}
+#menu button{position:relative;isolation:isolate;min-height:96px;padding:12px 6px;border:1px solid var(--finish-edge);background:linear-gradient(155deg,#285773dd,#15384fef 75%);box-shadow:inset 0 1px 0 #c1efff20,0 5px 14px #081c3040;letter-spacing:.015em;color:var(--finish-text);overflow:hidden}
+#menu button::before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 25% 0%,#9deaff15,transparent 65%);z-index:-1}
+#menu button .menu-icon32{color:var(--module-ice,#a5e5ff);width:32px;height:32px;filter:drop-shadow(0 2px 3px #051d3c80)}
+#menu button:last-child:not([data-module='Configurações']){grid-column:auto;flex-direction:column;min-height:96px}
+#menu button[data-module='Configurações']{grid-column:1/-1;min-height:56px;flex-direction:row}
+#menu button:focus-visible,button:focus-visible,[role=button]:focus-visible{outline:2px solid #b6edff;outline-offset:2px}
+.cockpitEntry391{filter:drop-shadow(0 6px 12px #051d3540)}
+.cockpitEntry391 #entry391 stop:first-child{stop-color:#204d68}.cockpitEntry391 #entry391 stop:last-child{stop-color:#6fa8c3}
+.cockpitEntry391 .arc392,.cockpitEntry391 .needle391{animation:none!important}.cockpitEntry391 .arc392{stroke-linecap:butt}
+/* a identidade de cada módulo usa seus ícones originais e um acento glacial próprio */
+[data-finish3999=profile]{--module-ice:#a8dfff}[data-finish3999=docs]{--module-ice:#b8e3f8}[data-finish3999=health]{--module-ice:#a4e4dd}[data-finish3999=emergency]{--module-ice:#b2e7ed}[data-finish3999=weather]{--module-ice:#bcecff}[data-finish3999=map]{--module-ice:#a1dfe7}[data-finish3999=route]{--module-ice:#a9ddf5}[data-finish3999=fuel]{--module-ice:#8ee8f4}[data-finish3999=fx]{--module-ice:#b5e5e1}[data-finish3999=translate]{--module-ice:#b4dafa}[data-finish3999=hotel]{--module-ice:#bcdff5}[data-finish3999=finance]{--module-ice:#9ee6e8}[data-finish3999=maintenance]{--module-ice:#afd3ed}[data-finish3999=photo]{--module-ice:#d0e9ff}[data-finish3999=music]{--module-ice:#b7d9ff}[data-finish3999=diary]{--module-ice:#c4e5f7}[data-finish3999=radar]{--module-ice:#91dce9}[data-finish3999=stats]{--module-ice:#a9d6ff}[data-finish3999=bag]{--module-ice:#b4dfe6}[data-finish3999=clothes]{--module-ice:#bde5f4}[data-finish3999=tools]{--module-ice:#b2d5ec}[data-finish3999=check]{--module-ice:#a8e6df}[data-finish3999=medals]{--module-ice:#c1e8ff}[data-finish3999=offline]{--module-ice:#a5e4f5}[data-finish3999=search]{--module-ice:#b5ddf7}[data-finish3999=notice]{--module-ice:#c1e3fa}[data-finish3999=settings]{--module-ice:#c4ddf1}
+#modal{border-color:#82b8d481;background:linear-gradient(155deg,#183d56,#102b41 62%);box-shadow:0 20px 70px #020e1dc9,inset 0 1px 0 #bcecff28}
+#modal .top{background:linear-gradient(110deg,#1d4761,#14354d);border-bottom:1px solid #73acc877;gap:10px;min-height:64px;isolation:isolate}
+#modal .top h2{flex:1;min-width:0;overflow-wrap:anywhere;font-size:clamp(17px,4.7vw,21px);letter-spacing:.01em;color:#edf9ff}
+.moduleMark3999{display:grid;place-items:center;width:36px;height:36px;flex:0 0 36px;border-radius:9px;border:1px solid #89b9d070;color:var(--module-ice,#a5e5ff);background:#071f334f}
+.moduleMark3999 svg{width:22px;height:22px;display:block}
+#modal .hero31,#modal .utility397{border-color:#7fb6d26b;background:linear-gradient(145deg,#28536b7d,#143448aa);box-shadow:inset 0 1px 0 #c7efff12,0 4px 14px #061b302b}
+#modal .hero31 h2,#modal .hero31 .menu-icon32,#modal #content h3{color:var(--module-ice,#a5e5ff)}
+#modal #content{min-width:0;overflow-wrap:anywhere}
+#modal #content input:not([type=checkbox]),#modal #content textarea,#modal #content select{background:#0f2c42;border-color:#6e9bb7;color:#f0faff}
+#modal #content .wide{background:linear-gradient(130deg,#2d5871,#1b4059);border-color:#76b2d078;box-shadow:inset 0 1px 0 #c4eeff15}
+#modal .cards35 button{min-width:0;overflow-wrap:anywhere;border-color:#7cacc666}
+#modal #content button:not(.wide){overflow-wrap:anywhere}
+#modal #content [hidden]{display:none!important}
+/* cockpit: static cinematic finish; no new startup or GPS feature */
+.panelhost371 .premium38,.panelhost371 .premium38:fullscreen{background:radial-gradient(ellipse at 50% 43%,#123d5520 0%,#031526b0 88%),linear-gradient(120deg,#051a2a85,#0c3c4e40 55%,#0315258c),url('./cockpit-montanha.webp') center 65%/cover no-repeat}
+.premium38::before,.premium38::after{opacity:.22}
+.premium38 .cockpithead37{border-bottom:1px solid #85d9edb0;box-shadow:0 5px 12px -9px #b3f1ff;background:linear-gradient(90deg,#092c4266,#0a334826,#092c4266)}
+.premium38 .cockpithead37 small[data-gps-state3999=stopped]::before{color:#91a8b6}.premium38 .cockpithead37 small[data-gps-state3999=waiting]::before{color:#e5c178}
+.premium38 .metric31{border-color:#83c7dbad;background:linear-gradient(145deg,#153c50e8,#082333e8 85%);box-shadow:inset 0 1px 0 #c6f3ff24,inset 0 -1px 0 #061926a0,0 3px 9px #03142055}
+.premium38 .metric31 small{color:#d0e9f3;font-weight:550}.premium38 .metric31 strong{font-weight:680;letter-spacing:-.025em}
+.premium38 .metric31 .icon381{color:#a3e9f4;filter:drop-shadow(0 1px 2px #011a2a77)}
+.premium38 .dial38{filter:drop-shadow(0 5px 11px #02172499)}.premium38 .bezel396{stroke-width:1.2;opacity:.7}.premium38 .dialread38 strong{font-weight:750;text-shadow:0 3px 8px #00121d,0 0 15px #b3eaff30}.premium38 .dial38 svg text{font-weight:600;letter-spacing:.3px}.premium38 .needle3999{filter:drop-shadow(0 0 2px #8befff)}
+.premium38 .controls38 button,.premium38 .cockpithead37 button{background:linear-gradient(160deg,#245165,#092a3b);border-color:#8ad8e8b8;box-shadow:inset 0 1px 0 #b6f6ff25}
+.panelhost371 .premium38.day37,.panelhost371 .premium38.day37:fullscreen{background:radial-gradient(ellipse at 50% 43%,#d8f1f58a,#85b8d2c9),url('./cockpit-montanha.webp') center 65%/cover no-repeat}
+.premium38.day37 .metric31{background:linear-gradient(145deg,#e1f5fbdc,#b7dcebdc);border-color:#397c9a;box-shadow:inset 0 1px 0 #fff9,0 2px 6px #254f6830}.premium38.day37 .metric31 .icon381{color:#17617e;filter:none}.premium38.day37 .cockpithead37{background:transparent}.premium38.day37 .controls38 button,.premium38.day37 .cockpithead37 button{color:#153e57;background:linear-gradient(145deg,#def4fb,#b8dcec);border-color:#4e91aa}.premium38.day37 .dialread38 strong{text-shadow:0 1px 0 #fff8}.premium38.day37 .needle3999 path{stroke:#164f6a}
+/* Preserve the original square-ish tile radius; keep controls readable on small displays. */
+@media(max-width:360px){#menu{gap:7px}#menu button{min-height:86px;font-size:11px}.moduleMark3999{width:30px;height:30px;flex-basis:30px}#modal .top{padding-inline:10px}}
+@media(prefers-reduced-motion:reduce){#menu button,#modal .top,#modal .top:after,#modal .enter393,#modal .enter393>*,.cockpitEntry391 .arc392,.cockpitEntry391 .needle391{animation:none!important;transition:none!important}}

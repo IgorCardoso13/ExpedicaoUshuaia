@@ -830,3 +830,17 @@ main>.panel #deposit{background:linear-gradient(115deg,#a7e4fc,#6db9db);color:#0
 
 /* 4.0.7: speed color follows displayed speed in both layouts. */
 .sport403.fast38 .dial38 .ledBlue406{stroke:#88eeff}.sport403.day37.fast38 .dial38 .ledBlue406{stroke:#167ca7}.sport403 .dialread38 strong{color:inherit}.sport403.speedHot407 .dialread38 strong{color:#ff5366;text-shadow:0 0 8px #ff435c44}.sport403.day37.speedHot407 .dialread38 strong{color:#b51c26;text-shadow:none}.sport403.fast38:not(.speedHot407) .dialread38 strong{color:inherit}.sport403.day37.fast38:not(.speedHot407) .dialread38 strong{color:inherit}
+/* 4.0.8 instrument families */
+.sport403 .dial38,.sport403 .dial38 svg,.sport403 .dial38 .ledBlue406,.sport403 .dial38 .ledRed406{transition:none!important;filter:none!important}
+.sport403 .face408{fill:#102c3d;stroke:#77b5ca;stroke-width:2.5}.sport403.day37 .face408{fill:#d6eaf3;stroke:#42788e}
+.sport403[data-style408="1"] .metric31{border-radius:0!important;clip-path:polygon(0 0,92% 0,100% 25%,100% 100%,8% 100%,0 75%)}
+.sport403[data-style408="2"] .metric31{border-radius:2px!important;border-left:5px solid var(--sport-accent)!important;background-image:linear-gradient(90deg,#73cde41c,transparent)!important}
+.sport403[data-style408="3"] .metric31{border-radius:0!important;clip-path:polygon(8% 0,100% 0,94% 100%,0 100%);border-bottom:3px solid var(--sport-accent)!important}
+.sport403[data-style408="4"] .metric31{border-radius:100px!important;padding-inline:1.5cqw!important}
+.sport403[data-style408="5"] .metric31{border-radius:0!important;clip-path:polygon(7% 0,93% 0,100% 100%,0 100%);padding-inline:1.3cqw!important}
+.sport403[data-style408="6"] .metric31{border-radius:30px 8px 30px 8px!important;border:2px double #78a8bb!important}
+.sport403[data-style408="7"] .cockpitcol37:first-child .metric31{border-radius:8px 45% 45% 8px!important;padding-right:2cqw!important}
+.sport403[data-style408="7"] .cockpitcol37:last-child .metric31{border-radius:45% 8px 8px 45%!important;padding-left:2cqw!important}
+.sport403[data-style408="7"] .cockpitfoot37 .metric31{border-radius:8px 8px 40% 40%!important}
+.sport403[data-style408="2"] .dialread38 strong{font-family:monospace;letter-spacing:-.08em}.sport403[data-style408="1"] .dialread38 strong,.sport403[data-style408="7"] .dialread38 strong{font-style:italic}.sport403[data-style408="6"] .dialread38 strong{font-family:Georgia,serif}
+.styles408{position:absolute;inset:0;z-index:100;background:#061824ed;display:grid;place-items:center;padding:2cqh;overflow:auto}.stylesBox408{width:min(95%,800px);max-height:100%;overflow:auto;display:grid;gap:8px;padding:12px;color:#e1f6ff;background:#102c3d;border:1px solid #78b5ca;border-radius:12px}.stylesBox408 h2{margin:0;font-size:18px}.stylesGrid408{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.stylesGrid408 button{display:grid;justify-items:center;gap:2px;padding:4px;min-width:0;color:#b9edff;background:#0b2030;border:1px solid #42687b;border-radius:8px;font-size:11px}.stylesGrid408 button[aria-pressed=true]{border:2px solid #83eaff}.stylesGrid408 svg{width:100%;height:clamp(45px,19cqh,110px)}.stylesBox408>button{min-height:30px}.stylesGrid408 .arc38{stroke:#83eaff;stroke-dasharray:45 100}.stylesGrid408 .ledRed406{stroke:#ff5366}.stylesGrid408 .face408{fill:#102c3d}

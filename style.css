@@ -561,3 +561,180 @@ body.introActive400 #snow .particle402,body.introActive400 .financeSnow400 .part
  .sport403 .cockpithead37 small[data-gps-state3999]{font-size:9px}
 }
 @media (prefers-reduced-motion:reduce){.sport403 .metric31,.sport403 .segment400{transition:none!important}}
+
+/* 4.0.4 — coherent glacial surfaces across home, lists, forms and all modules. */
+body{background:radial-gradient(ellipse at 50% 0%,#315d78 0%,#173e59 44%,#102c43 100%);background-attachment:fixed}
+main{padding:clamp(12px,4vw,22px);max-width:650px}
+main>header{padding:4px 0 13px}
+main>header>svg{display:block;max-width:400px;height:auto;margin:0 auto 8px;filter:drop-shadow(0 5px 13px #071f3859)}
+main>header h1{font-weight:800;letter-spacing:.045em;line-height:1.25;margin:8px 0;font-size:clamp(19px,5.2vw,27px)}
+main>header p{letter-spacing:.12em;font-size:10px;color:#bbdceb;margin:6px 0}
+main>.panel{border-radius:17px;border-color:#8abbd59c;background:linear-gradient(150deg,#244d68ed,#102f48f5 75%);box-shadow:inset 0 1px 0 #bdedff2e,0 12px 26px #031b2f60;padding:clamp(12px,3.7vw,19px)}
+main>.panel #left{font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.045em}
+main>.panel .track{height:9px;background:#406885;border:1px solid #95bbd638}
+main>.panel #bar{background:linear-gradient(90deg,#6fc1e5,#bcefff);box-shadow:0 0 11px #9ce8ff70}
+main>.panel .tile{border-color:#75a9c65c;border-radius:11px;background:linear-gradient(150deg,#28516c,#153b56);box-shadow:inset 0 1px 0 #b8edff14;text-align:left}
+main>.panel .tile small{color:#c7e6f7}
+main>.panel .tile strong{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+main>.panel #deposit{background:linear-gradient(115deg,#a7e4fc,#6db9db);color:#0d3048;font-weight:750;border-color:#c1edff;min-height:44px}
+.moduleFilter404{display:flex;align-items:center;gap:8px;margin:16px 0 10px}
+.moduleFilter404 input{flex:1;min-width:0;margin:0!important;outline-offset:2px;background:#102f46;border-color:#6b9bb9a6;border-radius:12px;min-height:44px}
+.moduleFilter404 button{font-size:12px;min-height:44px;background:#1d4963}
+.moduleFilterStatus404{color:#b9dce9;font-size:12px;margin:0 2px 8px}
+#menu{gap:9px;margin-top:8px}
+#menu button[data-module]{border-radius:13px;min-height:89px;background:linear-gradient(145deg,#2b526c,#142e45);border-color:#77aac66e;box-shadow:inset 0 1px 0 #bde6f91e,0 4px 9px #071f3357;letter-spacing:0;line-height:1.25;padding:10px 5px;font-weight:650}
+#menu button[data-module] .menu-icon32{width:30px;height:30px;margin-bottom:7px;filter:none}
+#menu button[data-module]::before{background:linear-gradient(135deg,#d1efff12,transparent 53%)}
+#menu button[data-module=Configurações]{min-height:53px}
+#menu [hidden],.moduleFilter404 [hidden],.moduleFilterStatus404[hidden]{display:none!important}
+.status391{color:#b8d8e8;margin-top:5px}
+.cockpitEntry391{filter:drop-shadow(0 7px 11px #061f334c)}
+/* Dialogs share hierarchy and contrast; module-specific accent colours remain. */
+#modal{width:min(96vw,610px);border-radius:19px;background:linear-gradient(155deg,#16394f,#102c41 65%);border-color:#83b9d47d}
+#modal .top{min-height:60px;padding:11px 13px;background:linear-gradient(115deg,#224b64,#14364e);border-bottom-color:#83b8d45c}
+#modal .top h2{font-weight:750;line-height:1.2;letter-spacing:0}
+#modal .top button{border-radius:10px;min-width:42px;min-height:42px;display:grid;place-items:center;background:#183850}
+#modal .moduleMark3999{width:38px;height:38px;flex-basis:38px;border:1px solid #94cae269;border-radius:11px;background:linear-gradient(145deg,#122f47,#254c62)}
+#modal #content{padding:14px;line-height:1.45}
+#modal #content h3{font-size:17px;font-weight:750;margin:18px 0 10px;letter-spacing:-.015em}
+#modal #content .hero31,#modal #content .utility397{border-radius:14px;border:1px solid #7caec953;background:linear-gradient(140deg,#24475dc7,#122e44d9);box-shadow:inset 0 1px 0 #d4f0ff14,0 4px 10px #03182742}
+#modal #content .metric31{border-radius:11px;border-color:#7eabc35c;background:linear-gradient(145deg,#24495f,#143348)}
+#modal #content .metric31 strong{font-variant-numeric:tabular-nums;line-height:1.2;overflow-wrap:anywhere}
+#modal #content .cards35{gap:9px}
+#modal #content .card35{border-radius:12px;background:linear-gradient(140deg,#294e65,#17374e);border-color:#7aaec766;min-width:0;box-shadow:inset 0 1px 0 #c7f3ff14;line-height:1.32}
+#modal #content .card35 strong{font-weight:720}
+#modal #content .line{gap:8px;min-width:0;border-bottom-color:#83afd137}
+#modal #content .line>span{min-width:0;overflow-wrap:anywhere}
+#modal #content .line>button{flex-shrink:0}
+#modal #content input:not([type=checkbox]):not([type=radio]):not([type=range]),#modal #content textarea,#modal #content select{border-radius:10px;min-height:43px;background:#0c2b41;border:1px solid #77a8c277;padding:10px;color:#effbff}
+#modal #content input::placeholder,#modal #content textarea::placeholder{color:#91b5c9}
+#modal #content button.wide{min-height:43px;font-weight:650;line-height:1.3;border-radius:11px;background:linear-gradient(135deg,#2b536a,#17384f);border-color:#77aac080;box-shadow:inset 0 1px 0 #c7eaff15}
+#modal #content button:focus-visible,#modal #content input:focus-visible{outline:2px solid #bcecff;outline-offset:2px}
+#modal #content .muted{color:#b6cedd;line-height:1.5}
+#modal #content progress{accent-color:#91dbfa}
+#modal #content [hidden]{display:none!important}
+.diagnostic404 .diagRow404{display:flex;align-items:center;gap:10px;padding:9px 0;justify-content:space-between;border-top:1px solid #87a9bd36;font-size:13px}
+.diagRow404 strong{text-align:right;overflow-wrap:anywhere}
+.diagGood404{color:#a3e4cb}.diagCheck404{color:#f4cc9a}.diagNeutral404{color:#cce6f5}
+
+/* Weather remains regional, with a cleaner search and forecast hierarchy. */
+.weatherControls404{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;margin-bottom:8px}
+.weatherControls404 button{min-height:41px;border-radius:10px;font-size:13px;line-height:1.2}
+.weatherGps404{background:linear-gradient(130deg,#7dc9e9,#b6e8f6)!important;color:#113348!important;font-weight:750;border-color:#a2e3f8!important}
+.weatherRefresh404{background:#1b435c}
+.weatherSearch404{display:flex;grid-column:1/-1;gap:7px}
+.weatherSearch404 input{flex:1;min-width:0;margin:0!important}
+.weatherSearch404 button{flex:none}
+.weatherSearchResults404{grid-column:1/-1}
+.weatherSearchResults404:empty{display:none}
+.weatherDest404{grid-column:1/-1;display:flex;gap:6px;overflow:auto;scrollbar-width:thin;padding-bottom:3px}
+.weatherDest404 button{flex-shrink:0;font-size:11px;min-height:33px;padding:7px 10px;border-radius:999px;background:#1b4157;border-color:#74a8c273;white-space:nowrap;color:#d8f1fe}
+.weatherStatus404{background:#0b2b41b5;border:1px solid #567e9966;border-radius:9px;color:#bee4f6;font-size:11px;padding:8px 10px;margin:8px 0 12px;overflow-wrap:anywhere}
+.weatherStatus404.weatherError404{color:#ffe0b4;border-color:#af8a6266;background:#58402a49}
+#modal #content .weatherHero404{padding:8px!important;border-color:#7baac36e}
+.weatherHero404 .weatherScene402{height:clamp(245px,65vw,335px);border-radius:11px;box-shadow:inset 0 0 25px #0b273a49}
+.weatherHero404 .weatherScene402::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:linear-gradient(0deg,#051d2c44,transparent 32%,#e7f8ff0b);box-shadow:inset 0 0 24px #0619283b}
+.weatherHero404 .weatherInfo402{padding:19px 15px 30px;background:linear-gradient(135deg,#041827ed 0%,#0a2b3e9e 38%,transparent 87%);max-width:100%}
+.weatherHero404 .weatherInfo402 h2{font-size:clamp(48px,13vw,68px);font-weight:820;letter-spacing:-.065em}
+.weatherHero404 .weatherInfo402 strong{font-weight:740;letter-spacing:.005em}
+.weatherLocal404{font-size:10px!important;margin-top:5px;opacity:.9}
+.weatherMetric404 .metricHead404{display:flex;gap:6px;align-items:center;min-width:0}
+.metricHead404 span{color:#9fdff8;font-size:15px;line-height:1}
+.metricHead404 small{color:#c6e0ee;min-width:0}
+#modal #content .weatherMetrics402 .metric31{padding:10px 9px;min-width:0}
+#modal #content .weatherMetrics402 .metric31 strong{font-size:clamp(15px,4.35vw,21px);white-space:normal}
+.weatherHours404{gap:7px;scrollbar-width:thin;scroll-snap-type:x proximity}
+#modal #content .weatherHours404 .hour404{min-width:88px;max-width:100%;scroll-snap-align:start;padding:9px 6px;display:grid;justify-items:center;gap:4px;text-align:center;background:linear-gradient(155deg,#254d64,#102d43)}
+.hour404 small{font-size:10px;white-space:nowrap}
+.hourGlyph404{font-size:24px;color:#c1eafd;line-height:1.15}
+.hour404 strong{font-size:21px;font-variant-numeric:tabular-nums;color:#ecf9ff}
+.tempMini404{height:31px;width:100%;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid #779bae40;background:linear-gradient(0deg,#a7d9ee0b,transparent)}
+.tempMini404 i{width:22px;height:var(--height404,0%);border-radius:4px 4px 0 0;background:linear-gradient(0deg,#357eab,#a3e3f5)}
+.hourRain404{height:4px;width:92%;border-radius:4px;background:#34566b;overflow:hidden}
+.hourRain404 i{display:block;width:var(--rain404,0%);height:100%;background:#70c3ea}
+.weatherWeek404{background:linear-gradient(160deg,#1a3d53,#102c40);border-radius:11px}
+.weatherDay404{grid-template-columns:43px minmax(0,1fr) minmax(60px,85px);gap:7px;padding:10px 7px}
+.dayRange404{min-width:0;text-align:right;display:grid;gap:6px}
+.tempRange404{height:5px;position:relative;background:#315267;border-radius:4px;overflow:hidden}
+.tempRange404 i{position:absolute;left:var(--lo404);width:var(--len404);height:100%;background:linear-gradient(90deg,#73bce5,#d0eaf7);border-radius:4px}
+@media(max-width:360px){
+ main{padding:12px}#menu{gap:7px}#menu button[data-module]{min-height:82px;font-size:11px}
+ #modal #content{padding:11px}
+ .weatherDay404{grid-template-columns:38px minmax(0,1fr) 61px;gap:5px}
+ .weatherDay404 .dayCondition402{font-size:12px}.weatherDay404 .dayTemps402{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){#menu button,#modal #content button,.moduleFilter404 button{transition:none!important}}
+
+/* 4.0.5 — instrument-cluster refinement. Existing photo assets and themes. */
+.panelhost371 .sport403,.panelhost371 .sport403:fullscreen{
+ --sport-edge:#7197ac80;
+ background:linear-gradient(90deg,#041421e8 0%,#061d2b87 35%,#061b2c40 50%,#061d2b87 65%,#041421e8 100%),url('./cockpit-montanha.webp') center 65%/cover no-repeat;
+ gap:1.15cqh;padding:clamp(6px,1.5cqh,13px)
+}
+.panelhost371 .sport403.day37,.panelhost371 .sport403.day37:fullscreen{
+ --sport-edge:#46758c70;
+ background:linear-gradient(90deg,#d7ecf5e8,#c6e5ef9c 34%,#c4e1eb40 50%,#c6e5ef9c 66%,#d7ecf5e8),url('./cockpit-montanha.webp') center 65%/cover no-repeat
+}
+.sport403::before,.sport403::after{opacity:0}
+.panelhost371 .sport403 .cockpithead37{
+ border:0;border-bottom:1px solid var(--sport-edge);border-radius:9px 9px 0 0;
+ background:linear-gradient(90deg,#0a2335e8,#102b3dc0,#0a2335e8);box-shadow:none;min-height:7.5cqh;padding:.25cqh 1.1cqw
+}
+.panelhost371 .sport403.day37 .cockpithead37{background:linear-gradient(90deg,#e5f5faef,#d0e9f2cb,#e5f5faef)}
+.panelhost371 .sport403 .cockpitbody37{
+ grid-template-columns:minmax(0,1fr) minmax(0,1.48fr) minmax(0,1fr);
+ gap:1.35cqw;align-items:center;min-height:0
+}
+.sport403 .cockpitcol37{display:grid;align-self:center;height:min(100%,55cqh);gap:1.05cqh;min-height:0}
+.sport403 .cockpitcol37:first-child{grid-template-rows:1.28fr 1fr 1fr}
+.sport403 .cockpitcol37:last-child{grid-template-rows:repeat(4,minmax(0,1fr))}
+.panelhost371 .sport403 .metric31{
+ border-radius:10px;border:1px solid var(--sport-edge);border-left:2px solid #81c4db91;
+ box-shadow:inset 0 1px 0 #d8f7ff12,0 3px 10px #00132148;
+ background:linear-gradient(115deg,#15384be8,#0a2132f5 75%);
+ padding:.7cqh .85cqw;min-height:0;column-gap:.85cqw
+}
+.panelhost371 .sport403.day37 .metric31{
+ background:linear-gradient(125deg,#f0fafff5,#d1e8f1f2);border-left-color:#377d98;
+ box-shadow:inset 0 1px 0 #fff,0 3px 8px #244e641a
+}
+.sport403 .metric31::before{display:none}
+.sport403 .metric31 small{font-size:clamp(9px,2.6cqh,13px);font-weight:550;letter-spacing:.005em}
+.sport403 .metric31 strong{font-size:clamp(13px,5.2cqh,30px);font-weight:740;letter-spacing:-.035em;margin:0}
+.sport403 .metric31 .icon381{width:4.6cqh;height:4.6cqh;opacity:.9}
+.sport403 .cycle382:after{opacity:.66;right:7px;top:5px}
+.sport403 .fuelbars38{gap:3px;margin:.65cqh 0 0}
+.sport403 .fuelbars38 span{border-radius:2px;height:clamp(5px,1.45cqh,9px);transform:none;box-shadow:none}
+.sport403 .fuelbars38 .lit38{background:#81e2ef;box-shadow:0 0 4px #60dce839}
+.sport403.day37 .fuelbars38 .lit38{background:#267a9d}
+.panelhost371 .sport403 .cockpitfoot37{gap:.7cqw;min-height:11.5cqh}
+.panelhost371 .sport403 .cockpitfoot37 .metric31{border-left-width:1px;padding:.75cqh .7cqw}
+.sport403 .cockpitfoot37 .metric31 strong{font-size:clamp(11px,4.25cqh,24px)}
+.sport403 .cockpitfoot37 .metric31 small{font-size:clamp(9px,2.5cqh,12px)}
+.sport403 .dial38{width:min(100%,63cqh);max-height:100%;filter:drop-shadow(0 7px 12px #00101a80)}
+.sport403 .dial38 svg{max-height:63cqh;overflow:visible}
+.sport403 .dial38 .dialFace403{stroke-width:2.1}
+.sport403 .dial38 .rim405{stroke:#8ab8cb50;stroke-width:.8}
+.sport403 .dial38 .segmentBed405{stroke:#071c2a;opacity:.78}
+.sport403.day37 .dial38 .segmentBed405{stroke:#8cadbf}
+.sport403 .dial38 .segment400{opacity:.32}
+.sport403 .dial38 .segment400.lit400{opacity:1;filter:drop-shadow(0 0 1.8px currentColor)}
+.sport403 .dial38 .redSegment403{opacity:.50}
+.sport403 .dial38 .redSegment403.lit400{opacity:1}
+.sport403 .dial38 .track403{opacity:.55}
+.sport403 .dial38 .danger403{opacity:.65}
+.sport403 .dial38 .speedMark403{font-weight:650}
+.sport403 .dial38 .needleTip403{stroke:none}
+.sport403 .dialread38{inset:33% 0 auto;gap:1px}
+.sport403 .dialread38 strong{font-weight:820;font-style:normal;font-size:clamp(30px,15.1cqh,82px);letter-spacing:-.075em;text-shadow:0 3px 12px #031725a0}
+.sport403 .dialread38 small{font-size:clamp(10px,2.75cqh,14px);font-weight:650;letter-spacing:.05em}
+.sport403.day37 .dialread38 strong{text-shadow:0 1px 2px #fff8}
+.sport403 .controls38{min-height:7.8cqh;gap:.7cqw}
+.sport403 .controls38 button,.sport403 .cockpithead37 button{border-radius:7px;box-shadow:none;border-color:var(--sport-edge);padding:.7cqh 1cqw}
+@container(max-height:340px){
+ .sport403 .cockpitcol37{height:min(100%,54cqh);gap:.75cqh}
+ .panelhost371 .sport403 .metric31{padding:.45cqh .65cqw}
+ .sport403 .metric31 strong{font-size:clamp(12px,4.8cqh,23px)}
+ .sport403 .cockpitfoot37 .metric31 strong{font-size:clamp(11px,4cqh,20px)}
+}
+@media(prefers-reduced-motion:reduce){.sport403 .dial38 .segment400{transition:none}}

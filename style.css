@@ -464,3 +464,100 @@ body.introActive400 #snow .particle402,body.introActive400 .financeSnow400 .part
 .weatherScene402.storm400::after{animation:stormGlow402 12s ease-in-out infinite;z-index:2;background:#d9f0ff}
 @keyframes stormGlow402{0%,76%,100%{opacity:0}82%{opacity:.10}87%{opacity:.035}92%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.particle402{display:none!important}.weatherScene402 .cloud400,.weatherScene402 .mist402,.weatherScene402.storm400::after{animation:none!important}}
+
+/* 4.0.3: route and typography have separate, non-overlapping beats. */
+#splash .introRoute401{opacity:0}
+#splash .introWords400>*{opacity:0}
+#splash.running400 .introStage401 .introArt401{animation:landscapeReveal401 2.8s cubic-bezier(.2,.6,.2,1) both}
+#splash.running400 .introStage401 .introWords400 span{animation:wordReveal400 .9s 10s both}
+#splash.running400 .introStage401 .introWords400 strong{animation:metalReveal401 1.25s 10.28s both}
+#splash.running400 .introStage401 .introWords400 b{animation:wordReveal400 .85s 10.95s both}
+#splash.running400 .introStage401 .introRule400,#splash.running400 .introStage401 .introWords400 p{animation:wordReveal400 .95s 11.45s both}
+#splash.running400 .introStage401 .introWords400 small{animation:wordReveal400 .9s 12.05s both}
+#splash.running400 .introStage401 .introWords400 em{animation:wordReveal400 .75s 12.3s both}
+#splash .introStage401 .introWords400 strong{background:linear-gradient(180deg,#e3edf3 0%,#aec2cc 34%,#718995 49%,#a8bdc7 54%,#66808e 100%);background-clip:text;-webkit-background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){
+ #splash.running400 .introStage401 .introWords400>*{animation:none!important;opacity:1;transform:none}
+ #splash .introRoute401{display:none}
+}
+
+/* Modo Painel: original landscapes and the day/night colours, with a faceted
+   instrument housing, more prominent speed, separate segmented scale and
+   angular, high-contrast information panels. */
+.panelhost371 .sport403,.panelhost371 .sport403:fullscreen{
+ --sport-accent:#80e7f6;--sport-edge:#73b4cb;--sport-ink:#f1fbff;
+ --sport-label:#cadee8;--sport-muted:#406072;--sport-alert:#ff717d;
+ background:linear-gradient(90deg,#061a2be0,#071e3070 48%,#061a2bd9),radial-gradient(ellipse at 50% 42%,#30728e2b,#04132188 85%),url('./cockpit-montanha.webp') center 65%/cover no-repeat;
+ padding:clamp(5px,1.55cqh,13px);gap:1.25cqh
+}
+.panelhost371 .sport403.day37,.panelhost371 .sport403.day37:fullscreen{
+ --sport-accent:#167f9a;--sport-edge:#36788e;--sport-ink:#102c42;--sport-label:#25495e;--sport-muted:#a5c5d4;--sport-alert:#b51c26;
+ background:linear-gradient(90deg,#d6eff8da,#acd4e367 48%,#c5e3f0da),radial-gradient(ellipse at center,#e9f8ff20,#79aac5a6),url('./cockpit-montanha.webp') center 65%/cover no-repeat
+}
+.sport403::before,.sport403::after{opacity:.16}
+.panelhost371 .sport403 .cockpithead37{
+ flex:0 0 auto;min-height:8cqh;gap:1.1cqw;padding:.6cqh 1cqw;position:relative;border:1px solid var(--sport-edge);
+ border-radius:3px 12px 3px 12px;background:linear-gradient(100deg,#071c2cdd,#12374bbb 60%,#071c2cdd);
+ box-shadow:inset 0 -1px 0 #b8f0fa22,0 3px 12px #00122244
+}
+.panelhost371 .sport403.day37 .cockpithead37{background:linear-gradient(100deg,#e9f8ffd8,#badcebf2,#e9f8ffd8)}
+.sport403 .cockpithead37 strong{font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums;font-size:clamp(14px,5cqh,25px)}
+.sport403 .cockpithead37 small[data-gps-state3999]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;font-size:clamp(9px,2.7cqh,14px)}
+.panelhost371 .sport403 .cockpitbody37{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:1cqw;align-items:center;min-height:0}
+.sport403 .cockpitcol37{gap:.9cqh}
+.panelhost371 .sport403 .metric31{
+ position:relative;min-width:0;isolation:isolate;border:1px solid var(--sport-edge);border-radius:3px 11px 3px 11px;
+ background:linear-gradient(112deg,#163b50ee,#0b2234fa 64%,#091d2ce8);
+ padding:1.08cqh .78cqw;column-gap:.85cqw;grid-template-columns:4.9cqh minmax(0,1fr);
+ box-shadow:inset 0 1px 0 #d8f7ff30,inset 0 -1px 0 #0014217d,0 3px 8px #00132160
+}
+.panelhost371 .sport403.day37 .metric31{
+ background:linear-gradient(125deg,#edfaffef,#c4e0ebf2 67%,#a9cfdfef);box-shadow:inset 0 1px 0 #fff,0 2px 5px #2e638633
+}
+.sport403 .metric31::before{content:"";position:absolute;top:-1px;right:12px;width:30%;height:2px;background:var(--sport-accent);opacity:.85;clip-path:polygon(0 0,100% 0,90% 100%,12% 100%);pointer-events:none}
+.sport403 .metric31 small{color:var(--sport-label);font-weight:600;font-size:clamp(9px,2.7cqh,13px);line-height:1.15}
+.sport403 .metric31 strong{color:var(--sport-ink);font-family:system-ui,sans-serif;font-weight:780;font-size:clamp(13px,5.05cqh,29px);font-variant-numeric:tabular-nums;letter-spacing:-.035em;line-height:1.12;white-space:normal}
+.sport403 .metric31 .icon381{width:4.9cqh;height:4.9cqh;color:var(--sport-accent);filter:none}
+.panelhost371 .sport403 .cockpitfoot37{grid-template-columns:repeat(5,minmax(0,1fr));gap:.7cqw;min-height:12cqh;flex:0 0 auto}
+.panelhost371 .sport403 .cockpitfoot37 .metric31{padding:.9cqh .65cqw;grid-template-columns:4.1cqh minmax(0,1fr);column-gap:.55cqw}
+.sport403 .cockpitfoot37 .metric31 .icon381{width:4.1cqh;height:4.1cqh}
+.sport403 .cockpitfoot37 .metric31 strong{font-size:clamp(11px,4.1cqh,24px)}
+.sport403 .cockpitfoot37 .metric31 small{font-size:clamp(9px,2.55cqh,12px)}
+.sport403 .fuelbars38{gap:2px;margin-top:.8cqh}
+.sport403 .fuelbars38 span{height:clamp(5px,1.65cqh,9px);border-radius:0;transform:skewX(-9deg)}
+.sport403 .dial38{width:min(100%,57cqh);max-width:100%;max-height:100%;color:var(--sport-accent);filter:drop-shadow(0 6px 8px #03172580)}
+.sport403 .dial38 svg{width:100%;height:auto;max-height:57cqh;filter:none;overflow:visible}
+.sport403 .dial38 .dialFace403{stroke-width:2.8}
+.sport403 .dial38 .track403{stroke:var(--sport-muted);opacity:.7}
+.sport403 .dial38 .danger403{stroke:var(--sport-alert);opacity:.5}
+.sport403 .dial38 .tick403{stroke:#a9cbd9;opacity:.85}
+.sport403 .dial38 .speedMark403{fill:#ebf6fc;font-family:system-ui,sans-serif;font-weight:700}
+.sport403.day37 .dial38 .speedMark403{fill:#16384c}
+.sport403.day37 .dial38 .tick403{stroke:#31596b}
+.sport403 .dial38 .speedMark403.hot403{fill:var(--sport-alert)}
+.sport403 .dial38 .tick403.hot403{stroke:var(--sport-alert)}
+.sport403 .dial38 .segment400{fill:var(--sport-accent);opacity:.26;transition:none}
+.sport403 .dial38 .segment400.lit400{opacity:1}
+.sport403 .dial38 .redSegment403{fill:var(--sport-alert)}
+.sport403 .dial38 .redSegment403.lit400{opacity:1}
+.sport403 .dial38 .needleTip403{fill:#effcff;stroke:#173b4d;stroke-width:.7}
+.sport403.day37 .dial38 .needleTip403{fill:#124f67;stroke:#e8f9ff}
+.sport403.fast38 .dial38 .needleTip403{fill:var(--sport-alert)}
+.sport403.fast38 .arc38{stroke:var(--sport-alert)}
+.sport403 .dialread38{inset:32% 0 auto;gap:0;text-align:center}
+.sport403 .dialread38 strong{font-size:clamp(30px,15cqh,78px);font-weight:850;font-style:oblique 8deg;letter-spacing:-.075em;line-height:1.02;margin-inline:-.075em 0;color:var(--sport-ink)}
+.sport403 .dialread38 small{font-size:clamp(9px,2.9cqh,15px);font-weight:700;color:var(--sport-accent)}
+.sport403 .dialread38 small:last-child{font-size:clamp(8px,2.2cqh,12px);color:var(--sport-alert)}
+.sport403.fast38 .dialread38 strong{color:var(--sport-alert)}
+.sport403 .controls38{gap:.8cqw;flex:0 0 auto;min-height:8cqh}
+.sport403 .controls38 button,.sport403 .cockpithead37 button{border:1px solid var(--sport-edge);border-radius:3px 8px 3px 8px;font-weight:650;background:linear-gradient(145deg,#244c60,#0b2738);padding:.85cqh 1.03cqw}
+.sport403.day37 .controls38 button,.sport403.day37 .cockpithead37 button{background:linear-gradient(145deg,#f0fbff,#bddce8)}
+.sport403 .controls38 small{font-size:clamp(9px,2.5cqh,13px)}
+.sport403 .cycle382:after{font-size:clamp(8px,2.45cqh,12px)}
+@container (max-height:340px){
+ .sport403 .metric31{padding:.65cqh .65cqw}
+ .sport403 .cockpitfoot37 .metric31{padding:.6cqh .55cqw}
+ .sport403 .controls38 small:first-of-type{font-size:9px}
+ .sport403 .cockpithead37 small[data-gps-state3999]{font-size:9px}
+}
+@media (prefers-reduced-motion:reduce){.sport403 .metric31,.sport403 .segment400{transition:none!important}}

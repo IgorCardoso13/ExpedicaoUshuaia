@@ -1,5 +1,5 @@
-const CACHE='ushuaia-2027-v4000';
-const CORE=['./','./index.html','./style.css?v=4000','./app.js?v=4000','./manifest.json','./cockpit-montanha.webp','./cockpit-paisagem.webp','./abertura-400.mp3','./titan-400.mp3'];
+const CACHE='ushuaia-2027-v402';
+const CORE=['./','./index.html','./style.css?v=402','./app.js?v=402','./manifest.json','./cockpit-montanha.webp','./cockpit-paisagem.webp','./abertura-montanhas-401.webp','./abertura-400.mp3','./titan-402.mp3'];
 const OPTIONAL=['./icon-192.png','./icon-512.png','./splash.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE.map(f=>new Request(f,{cache:'reload'})));await Promise.allSettled(OPTIONAL.map(f=>c.add(new Request(f,{cache:'reload'}))));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('ushuaia-2027-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));

@@ -860,3 +860,31 @@ main>.panel #deposit{background:linear-gradient(115deg,#a7e4fc,#6db9db);color:#0
 /* 4.1.1 instrument refinements */
 .sport403[data-style408="9"] .dialread38{inset:39% 47% auto 2%}.sport403[data-style408="9"] .dialread38 strong{font-size:clamp(20px,9cqh,64px)}.sport403[data-style408="9"] .dialread38 small{font-size:clamp(8px,1.8cqh,12px)}.sport403[data-style408="9"] .metric31{border-radius:24px!important;border:1px solid #719bad!important}.sport403[data-style408="9"] .dial38{width:100%}.sport403[data-style408="9"].focus406 .dialread38 strong{font-size:clamp(24px,12cqh,80px)}
 .sport403[data-style408="2"] .dialread38,.sport403[data-style408="4"] .dialread38{inset:43% 0 auto}.sport403[data-style408="5"] .dialread38{inset:39% 0 auto}.sport403[data-style408="7"] .cockpitcol37:first-child .metric31{border-radius:8px 45% 45% 8px!important}.sport403[data-style408="7"] .cockpitcol37:last-child .metric31{border-radius:45% 8px 8px 45%!important}.sport403[data-style408="5"] .metric31{clip-path:none!important;border-radius:5px!important;border-left:4px solid var(--sport-accent)!important}.sport403[data-style408="3"] .metric31{clip-path:none!important;border-radius:0 18px 0 18px!important}.sport403[data-style408="4"] .metric31{border-radius:30px!important}.sport403[data-style408="6"] .metric31{border-radius:45% 12px!important}.sport403[data-style408="2"] .metric31{clip-path:none!important;border-radius:0!important}.sport403[data-style408="1"] .metric31{clip-path:none!important;transform:none;border-radius:4px 22px 4px 22px!important}.sport403[data-style408="9"] .dial38 svg{max-height:100%}.sport403.day37 .dial38 svg{color:#bde9fa}
+/* 4.1.2: reserve independent rows; size instruments against available body, not viewport. */
+.panelhost371 .sport403[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:5px;padding:6px;overflow:hidden;box-sizing:border-box}
+.panelhost371 .sport403.focus406[open]{grid-template-rows:auto minmax(0,1fr) auto}
+.panelhost371 .sport403 .cockpithead37,.panelhost371 .sport403 .controls38{min-height:0;position:relative;z-index:3;flex-wrap:wrap;gap:4px;padding:3px 5px}
+.panelhost371 .sport403 .controls38 button,.panelhost371 .sport403 .cockpithead37 button{flex:0 0 auto;min-height:30px;font-size:clamp(10px,2.8cqh,14px);padding:4px 7px;white-space:nowrap}
+.panelhost371 .sport403 .controls38 small{min-width:0;flex:0 1 auto;font-size:10px}
+.panelhost371 .sport403 .controls38 small:first-of-type{display:none}
+.panelhost371 .sport403 .cockpitbody37{height:100%;min-height:0;min-width:0;align-items:stretch;overflow:hidden;container-type:size;gap:6px}
+.panelhost371 .sport403 .cockpitcol37{height:100%;max-height:100%;min-height:0;min-width:0;align-self:stretch;gap:4px;grid-auto-rows:minmax(0,1fr)}
+.panelhost371 .sport403 .cockpitcol37:first-child{grid-template-rows:repeat(3,minmax(0,1fr))}
+.panelhost371 .sport403.focus406 .cockpitcol37:first-child{grid-template-rows:minmax(0,2fr) minmax(0,1fr)}
+.panelhost371 .sport403.focus406 .cockpitcol37:last-child{grid-template-rows:repeat(3,minmax(0,1fr))}
+.panelhost371 .sport403 .dial38{position:relative;align-self:center;justify-self:center;width:min(100%,100cqh);height:auto;aspect-ratio:1;max-height:100%;min-height:0;min-width:0;overflow:hidden}
+.panelhost371 .sport403 .dial38 svg{display:block;width:100%;height:100%;max-height:100%;overflow:hidden}
+.panelhost371 .sport403 .dialread38 strong{font-size:clamp(20px,24cqh,85px);line-height:1}
+.panelhost371 .sport403[data-style408="9"] .dialread38 strong{font-size:clamp(16px,13cqh,55px)}
+.panelhost371 .sport403 .dialread38 small,.panelhost371 .sport403 .focusHint406{font-size:clamp(8px,4cqh,12px);margin:0}
+.panelhost371 .sport403 .metric31{min-height:0;min-width:0;overflow:hidden;padding:3px 5px;column-gap:4px;grid-template-columns:18px minmax(0,1fr)}
+.panelhost371 .sport403 .metric31 .icon381{width:16px;height:16px}
+.panelhost371 .sport403 .metric31 small{font-size:clamp(8px,4.5cqh,12px);line-height:1.1}
+.panelhost371 .sport403 .metric31 strong{font-size:clamp(11px,8cqh,23px);line-height:1.05;overflow-wrap:anywhere}
+.panelhost371 .sport403 .cockpitfoot37{min-height:0;gap:4px;align-items:stretch}
+.panelhost371 .sport403 .cockpitfoot37 .metric31{padding:3px 4px;grid-template-columns:15px minmax(0,1fr)}
+.panelhost371 .sport403 .cockpitfoot37 .metric31 strong{font-size:clamp(11px,4cqh,21px)}
+.panelhost371 .sport403 .cockpitfoot37 .metric31 small{font-size:clamp(8px,2.5cqh,11px)}
+.panelhost371 .sport403.focus406 .fuelCard406{grid-template-columns:1fr;grid-template-rows:auto auto auto minmax(0,1fr);padding:4px;gap:2px}
+.panelhost371 .sport403.focus406 .fuelbars38{height:100%;max-height:100%;min-height:0;width:18px}
+.panelhost371 .sport403.focus406 .rangeCard406{min-height:0}
